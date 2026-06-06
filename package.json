@@ -1,0 +1,16 @@
+{
+  "name": "raxon-bridge-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "chaincode/*"
+  ],
+  "scripts": {
+    "dev": "docker compose -f infra/docker-compose.yml up --build",
+    "down": "docker compose -f infra/docker-compose.yml down",
+    "lint": "echo \"Add lint commands per package\"",
+    "test": "echo \"Add test commands per package\""
+  }
+}

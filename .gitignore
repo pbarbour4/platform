@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.tmp/
+.DS_Store
+.vscode-test/
+playwright-report/
+test-results/
+minio-data/
+postgres-data/
